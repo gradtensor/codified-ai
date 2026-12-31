@@ -4,7 +4,7 @@
 
 Run on the model until the pattern is proven, then codify it.
 
-> **Status:** early draft spec. There is no reference implementation yet. I am looking for collaborators. Everything here is open for comment.
+> **Status:** early draft spec. There is no production implementation yet. A toy reference demo now exists under [demo/](demo/). I am looking for collaborators. Everything here is open for comment.
 
 Article: [X Article link coming 5 Jan 2027]
 
@@ -77,6 +77,7 @@ See [SPEC.md](SPEC.md) for a precise definition.
 | File | What it is |
 | --- | --- |
 | [SPEC.md](SPEC.md) | Draft v0.1 of the core formats: task contract, coverage envelope, verification record, promotion and demotion rules, codification rate. |
+| [demo/](demo/) | Toy reference demo of the codification loop on synthetic multi-vendor invoices. |
 | [docs/open-problems.md](docs/open-problems.md) | The seven open problems, each linked to its issue. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to propose ideas, discuss, open pull requests, and how credit works. |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1. |
@@ -85,12 +86,12 @@ See [SPEC.md](SPEC.md) for a precise definition.
 
 - **Pick an issue.** The [open problems](https://github.com/gradtensor/codified-ai/issues) are listed as issues. Comment on the one you care about with how you would attack it: an approach, a paper, a dataset, or a small experiment.
 - **Comment on the spec.** Open an issue or pull request against [SPEC.md](SPEC.md).
-- **Start small.** The good first issues [collect public datasets](https://github.com/gradtensor/codified-ai/issues/11) and [write example task contracts](https://github.com/gradtensor/codified-ai/issues/12) need no code in this repo.
+- **Start small.** The good first issues [collect public datasets](https://github.com/gradtensor/codified-ai/issues/21) and [write example task contracts](https://github.com/gradtensor/codified-ai/issues/22) need no code in this repo.
 - **Design partners.** If you run a high-volume workflow and want a codifiability report on your own traces, get in touch.
 
 I will credit everyone who helps crack one of these problems in the next write-up. See the [credit policy](CONTRIBUTING.md#credit).
 
-**Working group.** We will start a fortnightly working group once at least 6 to 8 people commit to joining. Comment on the ["Working group: sign up"](https://github.com/gradtensor/codified-ai/issues/10) issue.
+**Working group.** We will start a fortnightly working group once at least 6 to 8 people commit to joining. Comment on the ["Working group: sign up"](https://github.com/gradtensor/codified-ai/issues/20) issue.
 
 ## Prior art
 

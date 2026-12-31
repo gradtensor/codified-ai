@@ -1,0 +1,63 @@
+{
+  "record_id": "vr.prog.invoice.fp_e0b28a93f5a7f826.v1",
+  "program_id": "prog.invoice.fp_e0b28a93f5a7f826.v1",
+  "program_version": 1,
+  "program_hash": "sha256:ad09b0da96a6a6e9e7e5c8b5d08b4aeb53e47a82a912923e058ab75f59eca1b3",
+  "ladder_rung": "pure_code",
+  "contract_id": "finance.invoice_extraction",
+  "contract_version": 1,
+  "oracle": {
+    "kind": "recorded_model_output",
+    "model": "mock-rule-extractor",
+    "model_version": "offline-1"
+  },
+  "datasets": [
+    {
+      "ref": "traces/week<=6/holdout/fp:e0b28a93f5a7f826",
+      "hash": "sha256:2d18556e86b0d92dfe61541eab29d5b9d332f8a5e11d98dd9b475196a2bb216a",
+      "count": 10,
+      "role": "verification",
+      "sample_refs": [
+        "INV-00285",
+        "INV-00353",
+        "INV-00367",
+        "INV-00420",
+        "INV-00543",
+        "INV-00569",
+        "INV-00570",
+        "INV-00626",
+        "INV-00740",
+        "INV-00746"
+      ]
+    }
+  ],
+  "pass_mark": {
+    "fixed_at": "2026-12-01T00:00:00Z",
+    "parity_metric": "field_level_match",
+    "min_parity": 0.99,
+    "max_invariant_violation_rate": 0.0
+  },
+  "results": {
+    "parity": 1.0,
+    "fields_matched": 196,
+    "fields_total": 196,
+    "invariant_violations": 0,
+    "invariant_violation_rate": 0.0,
+    "outcome": "pass",
+    "failures": []
+  },
+  "coverage_envelope": "env.prog.invoice.fp_e0b28a93f5a7f826.v1",
+  "fingerprint": "fp:e0b28a93f5a7f826",
+  "created_at": "2026-12-31T05:57:36Z",
+  "signature": {
+    "algorithm": "hmac-sha256",
+    "key_id": "demo-local-hmac-v1",
+    "value": "0be46120c1a912174d174a1d86514653107a9fa6d9b5182b9feb24f4e42ac877"
+  },
+  "shadow": {
+    "parity": 1.0,
+    "invariant_violation_rate": 0.0,
+    "outcome": "pass",
+    "count": 8
+  }
+}
