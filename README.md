@@ -4,7 +4,7 @@
 
 Run on the model until the pattern is proven, then codify it.
 
-> **Status:** early draft spec. There is no reference implementation yet. I am looking for collaborators. Everything here is open for comment.
+> **Status:** early draft spec. There is no production implementation yet. A toy reference demo now exists under [demo/](demo/). I am looking for collaborators. Everything here is open for comment.
 
 Article: [X Article link coming 5 Jan 2027]
 
@@ -77,6 +77,7 @@ See [SPEC.md](SPEC.md) for a precise definition.
 | File | What it is |
 | --- | --- |
 | [SPEC.md](SPEC.md) | Draft v0.1 of the core formats: task contract, coverage envelope, verification record, promotion and demotion rules, codification rate. |
+| [demo/](demo/) | Toy reference demo of the codification loop on synthetic multi-vendor invoices. |
 | [docs/open-problems.md](docs/open-problems.md) | The seven open problems, each linked to its issue. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to propose ideas, discuss, open pull requests, and how credit works. |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1. |

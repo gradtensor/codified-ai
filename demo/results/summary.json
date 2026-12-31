@@ -1,0 +1,22 @@
+{
+  "mode": "offline",
+  "oracle_model": "mock-rule-extractor",
+  "seed": 20261231,
+  "weeks": 12,
+  "requests": 2400,
+  "final_week_codification_rate": 0.875,
+  "total_model_calls": 957,
+  "baseline_model_calls_if_never_codified": 2400,
+  "model_call_reduction": 0.6012500000000001,
+  "mean_accuracy_model_path": 0.9989563118873462,
+  "mean_accuracy_codified_path": 1.0,
+  "demotions": [
+    {
+      "week": 8,
+      "demotions": 2
+    }
+  ],
+  "week8_codification_rate": 0.385,
+  "week7_codification_rate": 0.78,
+  "week12_codification_rate": 0.875
+}
